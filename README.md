@@ -1,5 +1,9 @@
 # 🙏 Sacristia Digital - Sistema de Gestão Paroquial
 
+<!-- site-links -->
+> **[Case completo no site](https://rodrigodionizio.com.br/portfolio/calendario-liturgico-paroquial/) · [Como o app calcula a Páscoa](https://rodrigodionizio.com.br/como-o-app-calcula-a-data-da-pascoa-e-monta-o-ano-liturgico/) · [Escala da missa no celular](https://rodrigodionizio.com.br/a-escala-da-missa-saiu-da-planilha-e-foi-para-o-celular/)** · Autor: [Rodrigo Dionízio](https://rodrigodionizio.com.br) — sites, sistemas, redes e automação para pequenos negócios.
+
+
 > Sistema completo de gestão pastoral, calendário litúrgico e controle de equipes para paróquias católicas.
 
 [![Versão](https://img.shields.io/badge/versão-2.0-blue.svg)](https://github.com/rodrigodionizio/calendario-liturgico-paroquial)
